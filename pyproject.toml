@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lifedb-importers"
+version = "0.2.0"
+description = "Local-first personal context layer: ingest your full life data with three-count integrity reconciliation and expose it read-only to AI agents via SQLite FTS5 + MCP."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "jimmyallinai" }]
+keywords = ["personal-data", "local-first", "mcp", "sqlite", "fts5", "agent", "memory"]
+dependencies = []
+
+[project.scripts]
+lifedb = "lifedb_importers.cli:main"
+lifedb-import = "lifedb_importers.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

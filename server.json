@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.jimmyallinai/lifedb",
+  "description": "Local-first personal context layer: ingest multi-platform personal data with three-count integrity reconciliation and expose it read-only to AI agents via SQLite FTS5 + MCP.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/jimmyallinai/lifedb",
+    "source": "github"
+  },
+  "version_detail": {
+    "version": "0.2.0"
+  },
+  "packages": [
+    {
+      "registry_name": "pypi",
+      "name": "lifedb-importers",
+      "version": "0.2.0",
+      "runtime_hint": "python",
+      "package_arguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        },
+        {
+          "type": "named",
+          "name": "--db",
+          "description": "Absolute path to your local LifeDB SQLite database (life.db).",
+          "is_required": true
+        },
+        {
+          "type": "named",
+          "name": "--context-dir",
+          "description": "Optional read-only directory of markdown context docs (profile.md, now.md).",
+          "is_required": false
+        }
+      ]
+    }
+  ]
+}

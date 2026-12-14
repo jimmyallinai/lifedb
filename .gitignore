@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+build/
+dist/
+*.egg-info/
+# Personal data, databases, sessions, and local blocklists: never commit
+raw/
+out/
+lifedb-out/
+lifedb-demo/
+ci-demo/
+creds/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+*_cookies.json
+*.cookies.json
+*.session
+token.txt
+.lifedb/
+.prepublish_blocklist.local

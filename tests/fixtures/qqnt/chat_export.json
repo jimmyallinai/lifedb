@@ -1,0 +1,27 @@
+{
+  "chat_id": "qq_group_lab",
+  "chat_name": "Open Source Lab",
+  "messages": [
+    {
+      "msgId": "qq-1001",
+      "timestamp": "2026-05-11T14:00:00+08:00",
+      "senderName": "Taylor",
+      "is_self": false,
+      "content": "记得明天下午三点提交实验报告，实验记录表模板在共享目录。"
+    },
+    {
+      "msgId": "qq-1002",
+      "timestamp": "2026-05-11T14:02:10+08:00",
+      "senderName": "Me",
+      "is_self": true,
+      "content": "收到，我已经把数据清洗脚本和三数对账测试都跑绿了。"
+    },
+    {
+      "msgId": "qq-1003",
+      "timestamp": "2026-05-11T14:03:00+08:00",
+      "senderName": "Taylor",
+      "is_self": false,
+      "content": "[图片]"
+    }
+  ]
+}

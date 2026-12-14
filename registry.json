@@ -1,0 +1,76 @@
+{
+  "name": "lifedb",
+  "version": "0.2.0",
+  "importers": [
+    {
+      "name": "chatgpt-export",
+      "platform": "chatgpt",
+      "entry_kind": "file",
+      "status": "ready",
+      "note": "Official export zip / conversations.json with active-branch tree walking."
+    },
+    {
+      "name": "doubao-file",
+      "platform": "doubao",
+      "entry_kind": "file",
+      "status": "beta",
+      "note": "Local chats.jsonl or generic JSON export."
+    },
+    {
+      "name": "generic-file",
+      "platform": "(from mapping)",
+      "entry_kind": "file",
+      "status": "ready",
+      "note": "Any JSON/JSONL/CSV export + field-mapping config -> canonical JSONL."
+    },
+    {
+      "name": "wechat-export",
+      "platform": "wechat",
+      "entry_kind": "file",
+      "status": "ready",
+      "note": "Format-only parser for already-exported/decrypted WeChat JSONL/JSON/CSV files; decryption is out of scope."
+    },
+    {
+      "name": "qqnt-export",
+      "platform": "qqnt",
+      "entry_kind": "file",
+      "status": "ready",
+      "note": "Format-only parser for QQNT JSON/JSONL/TXT chat exports."
+    },
+    {
+      "name": "xiaomi-health",
+      "platform": "xiaomi_health",
+      "entry_kind": "file",
+      "status": "ready",
+      "note": "Xiaomi Fitness / Mi Health CSV daily summary or key-value sample export -> canonical JSONL + metrics_health_daily."
+    },
+    {
+      "name": "wechat-pay",
+      "platform": "wechat_pay",
+      "entry_kind": "file",
+      "status": "ready",
+      "note": "Official WeChat Pay CSV bill export -> canonical JSONL + finance_ledger (integer cents)."
+    },
+    {
+      "name": "bilibili-api",
+      "platform": "bilibili",
+      "entry_kind": "qr",
+      "status": "planned",
+      "note": "QR login + Web API pull."
+    },
+    {
+      "name": "douban",
+      "platform": "douban",
+      "entry_kind": "profile",
+      "status": "planned",
+      "note": "Browser profile reuse; user logs in on official page only."
+    },
+    {
+      "name": "kimi-file",
+      "platform": "kimi",
+      "entry_kind": "file",
+      "status": "planned",
+      "note": "Single-conversation export format not yet fixed."
+    }
+  ]
+}
