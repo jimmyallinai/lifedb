@@ -1,5 +1,7 @@
 # LifeDB
 
+[![CI](https://github.com/jimmyallinai/lifedb/actions/workflows/ci.yml/badge.svg)](https://github.com/jimmyallinai/lifedb/actions/workflows/ci.yml)
+
 **Local-first personal context layer: ingest your full life data with three-count integrity reconciliation and expose it read-only to AI agents via SQLite FTS5 + MCP.**
 
 > Your chats, AI conversations, health metrics, and payment ledgers belong on your disk—normalized, count-verified, and exposed **read-only** so any AI agent can query verbatim evidence without ever overwriting or deleting your history.
